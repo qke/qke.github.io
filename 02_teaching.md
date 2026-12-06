@@ -8,7 +8,7 @@ order: 2
 
 |         |                           |                                    |
 |---------|---------------------------|------------------------------------|
-| 2026-27 | Semester B @ CityUHK (DG) | SDSC6009 Machine Learning at Scale |
+| 2026-27 | Semester B @ CityUHK (DG) | DSC6009 Machine Learning at Scale |
 |         | Semester B                | DSC3016 Social Network Analysis    | 
 |         | Semester A                | DSC6026 Social Network Analysis    |
 | 2025-26 | Semester B @ CityUHK (DG) | SDSC6009 Machine Learning at Scale |
