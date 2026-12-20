@@ -3,13 +3,14 @@
     - title: "COMO: Closed-Loop Optical Molecule Recognition with Minimum Risk Training"
       authors: "Zhuoqi Lyu, <b>Q Ke</b>"
       venue: "Journal of Cheminformatics"
-      volume: ""
-      pages: ""
-      doi: "https://doi.org/"
-      image: "/assets/paper-fig/2027como.png"
+      volume: "18"
+      pages: "211"
+      doi: "https://doi.org/10.1186/s13321-026-01363-7"
+      image: "/assets/paper-fig/2026como.png"
       links:
         arXiv: "https://arxiv.org/abs/2604.23546"
         Models: "https://huggingface.co/Keylab/COMO"
+        Data: "https://huggingface.co/datasets/Keylab/OCSR-Benchmarks"
         Package: "https://pypi.org/project/como-ocsr/"
         Code: "https://github.com/netknowledge/COMO"
 
